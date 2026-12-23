@@ -18,6 +18,12 @@ BSc Mathematics student at PDUSU, Sikar (Rajasthan). I build data analysis proje
 
 ![](divider.svg)
 
+## 📊 Numbers from my projects
+
+![Project numbers](numbers.svg)
+
+![](divider.svg)
+
 ## 🧪 More work
 
 - [Edge-Case Breaker](https://github.com/piyyushkumar27/Edgecasebreaker): tests AI-generated code against edge cases that basic tests miss
@@ -34,3 +40,5 @@ BSc Mathematics student at PDUSU, Sikar (Rajasthan). I build data analysis proje
 **Apps**
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+![Thanks for visiting](footer.svg)
