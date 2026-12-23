@@ -1,8 +1,14 @@
-![Piyush: data analysis and web apps](banner_1.svg)
+![Piyush: web apps and data](banner3.svg)
 
 # Hi, I'm Piyush
 
-BSc Mathematics student at PDUSU, Sikar (Rajasthan). I build data analysis projects in Python and SQL, and turn some of them into live web apps.
+BSc Mathematics student at PDUSU, Sikar (Rajasthan). I build web apps, data projects and tools that test AI-written code.
+
+## ⚡ What I build
+
+![What I build](builds2.svg)
+
+- 🌐 **[freq](https://freqchat.up.railway.app)**: chat with strangers who like the same music artist, with their songs playing behind it
 
 ![](divider.svg)
 
@@ -27,6 +33,8 @@ BSc Mathematics student at PDUSU, Sikar (Rajasthan). I build data analysis proje
 ## 🧪 More work
 
 - [Edge-Case Breaker](https://github.com/piyyushkumar27/Edgecasebreaker): tests AI-generated code against edge cases that basic tests miss
+- [Sales Data Analysis](https://github.com/piyyushkumar27/sales-data-analysis): practice analysis of synthetic sales orders with Python and SQL
+- [Myntra Seller Analysis](https://github.com/piyyushkumar27/mynta-sql-analysis): SQL study of sellers, ratings and discounts (in progress)
 - [Customer Churn Analysis](https://github.com/piyyushkumar27/customer-churn-analysiis): my first data project, on which telecom customers leave and why
 
 ![](divider.svg)
